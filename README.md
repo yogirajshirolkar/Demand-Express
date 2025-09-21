@@ -1,4 +1,3 @@
-# Demand-Express
 Contact Book Web Application
 A responsive full-stack web application for managing contacts with a Node.js/Express backend and vanilla JavaScript frontend.
 
